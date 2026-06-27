@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://amandela1.github.io/portfolio/sitemap.xml

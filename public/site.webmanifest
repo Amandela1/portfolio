@@ -1,0 +1,21 @@
+{
+  "name": "Amanuel Teshome Kebede — Portfolio",
+  "short_name": "Amanuel Teshome",
+  "description": "Software Engineer · AI Training · Python / ML",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0B1120",
+  "theme_color": "#0B1120",
+  "icons": [
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
